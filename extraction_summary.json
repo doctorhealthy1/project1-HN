@@ -1,0 +1,20 @@
+{
+  "extraction_summary": {
+    "total_recipes": 10,
+    "categories": {
+      "mediterranean": 0,
+      "keto": 4,
+      "low-carb": 6,
+      "desserts": 0
+    },
+    "nutrition_sections": [
+      "meal_planning_principles",
+      "food_groups",
+      "portion_sizes",
+      "nutritional_guidelines",
+      "meal_timing",
+      "special_diets"
+    ],
+    "files_processed": 6
+  }
+}
